@@ -3,7 +3,7 @@ CXXFLAGS = -std=c++20 -Wall
 LDFLAGS = -lsfml-graphics -lsfml-window -lsfml-system -lsfml-audio
 SOURCES = main.cpp StartMenu.cpp Game.cpp Map.cpp WaveManager.cpp Balloon.cpp PregnantBalloon.cpp BombMenu.cpp Bullet.cpp
 OBJECTS = $(SOURCES:.cpp=.o)
-EXECUTABLE = game
+EXECUTABLE = TD
 
 all: $(EXECUTABLE)
 
