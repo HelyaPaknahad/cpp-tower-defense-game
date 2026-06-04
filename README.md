@@ -1,1 +1,20 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/id8Lbu0T)
+# Tower Defense (C++ / SFML)
+
+A complete tower defense game developed using C++ and SFML.
+
+## Features
+- Real-time game loop
+- Enemy wave spawning system
+- Tower placement & attack logic
+- Collision detection
+- OOP-based architecture
+- Resource & asset management
+
+## Technologies
+- C++
+- SFML
+
+## How to Run
+1. Install SFML
+2. Build using CMake / g++
+3. Run executable
